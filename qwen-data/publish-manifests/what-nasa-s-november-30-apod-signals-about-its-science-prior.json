@@ -1,0 +1,133 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-01T15:28:26.257Z",
+  "event_id": "evt-2026-11-30-space-astronomy-general-global",
+  "cluster_id": "evt-2026-11-30-space-astronomy-general-global",
+  "article_type": "analysis",
+  "title": "What NASA’s November 30 APOD Signals About Its Science Priorities",
+  "slug": "what-nasa-s-november-30-apod-signals-about-its-science-prior",
+  "canonical_slug": "2026-12-01-what-nasa-s-november-30-apod-signals-about-its-science-prior",
+  "expected_url": "/article/2026-12-01-what-nasa-s-november-30-apod-signals-about-its-science-prior",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-01-what-nasa-s-november-30-apod-signals-about-its-science-prior.mdx",
+  "published_at": "2026-12-01T15:28:26.254Z",
+  "section_id": "tech",
+  "section_label": "Tech",
+  "topic_id": "space-astronomy",
+  "topic_label": "Space & Astronomy",
+  "subsection": "Space & Astronomy",
+  "topics": [
+    "Space & Astronomy"
+  ],
+  "writer": {
+    "writer_id": "explainer",
+    "author_id": "olivia_brooks",
+    "author_name": "Olivia Brooks",
+    "author_title": "Explainers Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/slatnsftx0c/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/slatnsftx0c/cover.jpg",
+    "source_url": "https://unsplash.com/photos/a-group-of-men-standing-next-to-each-other-SlatNSFtX0c",
+    "asset_key": "unsplash:SlatNSFtX0c",
+    "alt_text": "Illustration for What NASA’s November 30 APOD Signals About Its Science Priorities",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "November photo",
+    "relevance_tier": "weak",
+    "article_relevance_score": 15,
+    "asset_quality_score": 96,
+    "editorial_fit_score": 38,
+    "image_fit_score": 0.75,
+    "visual_concepts": [
+      "space",
+      "moon",
+      "mars",
+      "nasa’s",
+      "november",
+      "signals"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.75,
+    "is_fallback": false
+  },
+  "tags": [
+    "Space & Astronomy",
+    "Analysis"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 1,
+    "total_sources": 2,
+    "direct_event_source_count": 2,
+    "independent_event_domains": 1,
+    "publish_ready_sources": [
+      {
+        "title": "APOD: 2026 November 30",
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+        "domain": "science.nasa.gov"
+      },
+      {
+        "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+        "domain": "science.nasa.gov"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [
+      "Canonical tag set is thinner than expected for publish review"
+    ],
+    "source_checks": {
+      "publish_ready_count": 2,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": [
+        {
+          "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+          "overlap_ratio": 0.14,
+          "shared_tokens": [
+            "apod"
+          ]
+        }
+      ]
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "space-astronomy",
+          "label": "Space & Astronomy",
+          "type": "topic"
+        },
+        {
+          "slug": "analysis",
+          "label": "Analysis",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "space-astronomy",
+        "topic_label": "Space & Astronomy",
+        "supported": true,
+        "matched_aliases": [
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "November photo",
+      "article_relevance_score": 15,
+      "relevance_tier": "weak",
+      "overlap_ratio": 1,
+      "shared_tokens": [
+        "november"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
