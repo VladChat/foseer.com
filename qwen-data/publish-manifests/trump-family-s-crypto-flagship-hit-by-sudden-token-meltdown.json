@@ -1,0 +1,138 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-01T12:45:54.486Z",
+  "event_id": "evt-2026-12-01-crypto-bitcoin-general-global-nvidia-china",
+  "cluster_id": "evt-2026-12-01-crypto-bitcoin-general-global-nvidia-china",
+  "article_type": "report",
+  "title": "Trump family's flagship crypto firm rocked by token meltdown",
+  "slug": "trump-family-s-crypto-flagship-hit-by-sudden-token-meltdown",
+  "canonical_slug": "2026-12-01-trump-family-s-crypto-flagship-hit-by-sudden-token-meltdown",
+  "expected_url": "/article/2026-12-01-trump-family-s-crypto-flagship-hit-by-sudden-token-meltdown",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-01-trump-family-s-crypto-flagship-hit-by-sudden-token-meltdown.mdx",
+  "published_at": "2026-12-01T12:45:54.484Z",
+  "section_id": "business",
+  "section_label": "Business",
+  "topic_id": "economy-markets",
+  "topic_label": "Economy & Markets",
+  "subsection": "Trump family's flagship crypto firm rocked by token meltdown",
+  "topics": [
+    "Trump family's flagship crypto firm rocked by token meltdown"
+  ],
+  "writer": {
+    "writer_id": "reporter",
+    "author_id": "emma_carter",
+    "author_name": "Emma Carter",
+    "author_title": "News Desk"
+  },
+  "image": {
+    "provider": "pexels",
+    "image_path": "~/assets/images/library/pexels/31686994/cover.jpg",
+    "file_relative_path": "src/assets/images/library/pexels/31686994/cover.jpg",
+    "source_url": "https://www.pexels.com/photo/majestic-tiger-stepping-through-snowy-wilderness-31686994/",
+    "asset_key": "pexels:31686994",
+    "alt_text": "Illustration for Trump Family’s Crypto Flagship Hit by Sudden Token Meltdown",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "Trump crypto photo",
+    "relevance_tier": "weak",
+    "article_relevance_score": 4,
+    "asset_quality_score": 92,
+    "editorial_fit_score": 29,
+    "image_fit_score": 0.72,
+    "visual_concepts": [
+      "stock market",
+      "trading floor",
+      "economy",
+      "trump",
+      "family’s",
+      "crypto"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.72,
+    "is_fallback": false
+  },
+  "tags": [
+    "Economy & Markets",
+    "Nvidia",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 2,
+    "total_sources": 2,
+    "direct_event_source_count": 2,
+    "independent_event_domains": 2,
+    "publish_ready_sources": [
+      {
+        "title": "Trump family's flagship crypto firm rocked by token meltdown",
+        "url": "https://www.cnn.com/2026/12/01/investing/trump-family-crypto-world-liberty",
+        "domain": "cnn.com"
+      },
+      {
+        "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+        "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+        "domain": "theguardian.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [],
+    "source_checks": {
+      "publish_ready_count": 2,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": [
+        {
+          "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+          "overlap_ratio": 0.13,
+          "shared_tokens": [
+            "trump"
+          ]
+        }
+      ]
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "economy-markets",
+          "label": "Economy & Markets",
+          "type": "topic"
+        },
+        {
+          "slug": "nvidia",
+          "label": "Nvidia",
+          "type": "entity"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "economy-markets",
+        "topic_label": "Economy & Markets",
+        "supported": true,
+        "matched_aliases": [
+          "markets",
+          "market"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "pexels",
+      "query_used": "Trump crypto photo",
+      "article_relevance_score": 4,
+      "relevance_tier": "weak",
+      "overlap_ratio": 1,
+      "shared_tokens": [
+        "trump",
+        "crypto"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
