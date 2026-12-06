@@ -1,0 +1,135 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-06T12:34:39.545Z",
+  "event_id": "evt-2026-12-06-news-general-global-supreme-court-jpmorgan",
+  "cluster_id": "evt-2026-12-06-news-general-global-supreme-court-jpmorgan",
+  "article_type": "report",
+  "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+  "slug": "supreme-court-clears-path-for-execution-of-fort-hood-shooter",
+  "canonical_slug": "2026-12-06-supreme-court-clears-path-for-execution-of-fort-hood-shooter",
+  "expected_url": "/article/2026-12-06-supreme-court-clears-path-for-execution-of-fort-hood-shooter",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-06-supreme-court-clears-path-for-execution-of-fort-hood-shooter.mdx",
+  "published_at": "2026-12-06T12:34:39.543Z",
+  "section_id": "news",
+  "section_label": "News",
+  "topic_id": "law-crime",
+  "topic_label": "Law & Crime",
+  "subsection": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+  "topics": [
+    "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter"
+  ],
+  "writer": {
+    "writer_id": "reporter",
+    "author_id": "john_smith",
+    "author_name": "John Smith",
+    "author_title": "News Desk"
+  },
+  "image": {
+    "provider": "pexels",
+    "image_path": "~/assets/images/library/pexels/34817204/cover.jpg",
+    "file_relative_path": "src/assets/images/library/pexels/34817204/cover.jpg",
+    "source_url": "https://www.pexels.com/photo/business-presentation-in-baghdad-courtroom-34817204/",
+    "asset_key": "pexels:34817204",
+    "alt_text": "A professional woman presents to a courtroom in Baghdad, Iraq, emphasizing strategy.",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "Execution of Fort Hood courtroom photo",
+    "relevance_tier": "acceptable",
+    "article_relevance_score": 87,
+    "asset_quality_score": 91,
+    "editorial_fit_score": 88,
+    "image_fit_score": 0.45,
+    "visual_concepts": [
+      "courthouse",
+      "justice",
+      "legal",
+      "supreme",
+      "court",
+      "clears"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.45,
+    "is_fallback": false
+  },
+  "tags": [
+    "Law & Crime",
+    "Supreme Court",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 2,
+    "total_sources": 3,
+    "direct_event_source_count": 3,
+    "independent_event_domains": 2,
+    "publish_ready_sources": [
+      {
+        "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+        "domain": "npr.org"
+      },
+      {
+        "title": "US supreme court clears way for firing squad execution of Fort Hood ...",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/supreme-court-firing-squad-execution-fort-hood",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "US to execute Fort Hood shooter by military firing squad",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+        "domain": "theguardian.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [],
+    "source_checks": {
+      "publish_ready_count": 3,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": []
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "law-crime",
+          "label": "Law & Crime",
+          "type": "topic"
+        },
+        {
+          "slug": "supreme-court",
+          "label": "Supreme Court",
+          "type": "theme"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "law-crime",
+        "topic_label": "Law & Crime",
+        "supported": true,
+        "matched_aliases": [
+          "courts",
+          "legal"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "pexels",
+      "query_used": "Execution of Fort Hood courtroom photo",
+      "article_relevance_score": 87,
+      "relevance_tier": "acceptable",
+      "overlap_ratio": 0.75,
+      "shared_tokens": [
+        "execution",
+        "fort",
+        "hood"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
