@@ -1,0 +1,142 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-08T15:23:00.087Z",
+  "event_id": "evt-2026-12-08-space-astronomy-general-global-nvidia",
+  "cluster_id": "evt-2026-12-08-space-astronomy-general-global-nvidia",
+  "article_type": "analysis",
+  "title": "What NASA’s Carina Nebula APOD Reveals About the Roman Telescope",
+  "slug": "what-nasa-s-carina-nebula-apod-reveals-about-the-roman-teles",
+  "canonical_slug": "2026-12-08-what-nasa-s-carina-nebula-apod-reveals-about-the-roman-teles",
+  "expected_url": "/article/2026-12-08-what-nasa-s-carina-nebula-apod-reveals-about-the-roman-teles",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-08-what-nasa-s-carina-nebula-apod-reveals-about-the-roman-teles.mdx",
+  "published_at": "2026-12-08T15:23:00.085Z",
+  "section_id": "tech",
+  "section_label": "Tech",
+  "topic_id": "space-astronomy",
+  "topic_label": "Space & Astronomy",
+  "subsection": "Space & Astronomy",
+  "topics": [
+    "Space & Astronomy"
+  ],
+  "writer": {
+    "writer_id": "explainer",
+    "author_id": "noah_bennett",
+    "author_name": "Noah Bennett",
+    "author_title": "Explainers Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/khfo8ejje2c/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/khfo8ejje2c/cover.jpg",
+    "source_url": "https://unsplash.com/photos/a-space-station-with-a-space-shuttle-attached-to-it-KHfo8Ejje2c",
+    "asset_key": "unsplash:KHfo8Ejje2c",
+    "alt_text": "Illustration for What NASA’s Carina Nebula APOD Reveals About the Roman Telescope",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "APOD photo",
+    "relevance_tier": "strong",
+    "article_relevance_score": 100,
+    "asset_quality_score": 96,
+    "editorial_fit_score": 99,
+    "image_fit_score": 1,
+    "visual_concepts": [
+      "space",
+      "moon",
+      "mars",
+      "nasa’s",
+      "carina",
+      "nebula"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 1,
+    "is_fallback": false
+  },
+  "tags": [
+    "Space & Astronomy",
+    "NASA",
+    "Analysis"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 2,
+    "total_sources": 3,
+    "direct_event_source_count": 3,
+    "independent_event_domains": 2,
+    "publish_ready_sources": [
+      {
+        "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+        "domain": "science.nasa.gov"
+      },
+      {
+        "title": "NASA’s Roman Space Telescope First Images Revealed",
+        "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+        "domain": "nasa.gov"
+      },
+      {
+        "title": "APOD: 2026 December 7",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+        "domain": "science.nasa.gov"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [],
+    "source_checks": {
+      "publish_ready_count": 3,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": [
+        {
+          "title": "APOD: 2026 December 7",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+          "overlap_ratio": 0.13,
+          "shared_tokens": [
+            "apod"
+          ]
+        }
+      ]
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "space-astronomy",
+          "label": "Space & Astronomy",
+          "type": "topic"
+        },
+        {
+          "slug": "nasa",
+          "label": "NASA",
+          "type": "entity"
+        },
+        {
+          "slug": "analysis",
+          "label": "Analysis",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "space-astronomy",
+        "topic_label": "Space & Astronomy",
+        "supported": true,
+        "matched_aliases": [
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "APOD photo",
+      "article_relevance_score": 100,
+      "relevance_tier": "strong",
+      "overlap_ratio": 1,
+      "shared_tokens": [
+        "apod"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
