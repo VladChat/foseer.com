@@ -1,0 +1,134 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-09T12:41:16.892Z",
+  "event_id": "evt-2026-12-09-news-general-global",
+  "cluster_id": "evt-2026-12-09-news-general-global",
+  "article_type": "report",
+  "title": "Meet the AP's 11 Breakthrough Entertainers of 2026",
+  "slug": "why-the-ap-s-11-breakthrough-entertainers-of-2026-matter",
+  "canonical_slug": "2026-12-09-why-the-ap-s-11-breakthrough-entertainers-of-2026-matter",
+  "expected_url": "/article/2026-12-09-why-the-ap-s-11-breakthrough-entertainers-of-2026-matter",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-09-why-the-ap-s-11-breakthrough-entertainers-of-2026-matter.mdx",
+  "published_at": "2026-12-09T12:41:16.890Z",
+  "section_id": "tech",
+  "section_label": "Tech",
+  "topic_id": "cybersecurity",
+  "topic_label": "Cybersecurity",
+  "subsection": "Meet the AP's 11 Breakthrough Entertainers of 2026",
+  "topics": [
+    "Meet the AP's 11 Breakthrough Entertainers of 2026"
+  ],
+  "writer": {
+    "writer_id": "explainer",
+    "author_id": "olivia_brooks",
+    "author_name": "Olivia Brooks",
+    "author_title": "Explainers Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/hvfubtoscna/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/hvfubtoscna/cover.jpg",
+    "source_url": "https://unsplash.com/photos/sand-dunes-appear-rippled-by-wind-HvfuBtOscNA",
+    "asset_key": "unsplash:HvfuBtOscNA",
+    "alt_text": "Illustration for Why the AP’s 11 Breakthrough Entertainers of 2026 Matter",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "Breakthrough Entertainers of technology photo",
+    "relevance_tier": "weak",
+    "article_relevance_score": 0,
+    "asset_quality_score": 94,
+    "editorial_fit_score": 26,
+    "image_fit_score": 0.7,
+    "visual_concepts": [
+      "lock icon",
+      "cybersecurity",
+      "digital security",
+      "breakthrough",
+      "entertainers",
+      "matter"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.7,
+    "is_fallback": false
+  },
+  "tags": [
+    "Cybersecurity",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 4,
+    "total_sources": 4,
+    "direct_event_source_count": 4,
+    "independent_event_domains": 4,
+    "publish_ready_sources": [
+      {
+        "title": "Meet the AP's 11 Breakthrough Entertainers of 2026",
+        "url": "https://apnews.com/article/ap-breakthrough-entertainers-2026-99172e22993f43224c49c045ac9ce87b",
+        "domain": "apnews.com"
+      },
+      {
+        "title": "Meet The Associated Press' Breakthrough Entertainers of 2026",
+        "url": "https://ctinsider.com/entertainment/article/meet-the-associated-press-breakthrough-22568318.php",
+        "domain": "ctinsider.com"
+      },
+      {
+        "title": "Meet The Associated Press' Breakthrough Entertainers of 2026",
+        "url": "https://gjsentinel.com/news/us/meet-the-associated-press-breakthrough-entertainers-of-2026/article_31f898aa-4b8a-5c43-b504-3278e4f71096.html",
+        "domain": "gjsentinel.com"
+      },
+      {
+        "title": "Meet The Associated Press' Breakthrough Entertainers of 2026 :: WRAL.com",
+        "url": "https://wral.com/news/ap/99172-meet-the-associated-press-breakthrough-entertainers-of-2026",
+        "domain": "wral.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [
+      "Canonical tag set is thinner than expected for publish review"
+    ],
+    "source_checks": {
+      "publish_ready_count": 4,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": []
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "cybersecurity",
+          "label": "Cybersecurity",
+          "type": "topic"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "cybersecurity",
+        "topic_label": "Cybersecurity",
+        "supported": true,
+        "matched_aliases": [
+          "security"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "Breakthrough Entertainers of technology photo",
+      "article_relevance_score": 0,
+      "relevance_tier": "weak",
+      "overlap_ratio": 0.67,
+      "shared_tokens": [
+        "breakthrough",
+        "entertainers"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
