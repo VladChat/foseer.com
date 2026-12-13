@@ -1,0 +1,134 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-13T12:40:22.096Z",
+  "event_id": "evt-2026-12-13-major-leagues-general-global-nba-congress",
+  "cluster_id": "evt-2026-12-13-major-leagues-general-global-nba-congress",
+  "article_type": "report",
+  "title": "Anthony Joshua finally beat Tyson Fury. What more does he have to prove?",
+  "slug": "anthony-joshua-finally-beats-tyson-fury-what-more-must-he-pr",
+  "canonical_slug": "2026-12-13-anthony-joshua-finally-beats-tyson-fury-what-more-must-he-pr",
+  "expected_url": "/article/2026-12-13-anthony-joshua-finally-beats-tyson-fury-what-more-must-he-pr",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-13-anthony-joshua-finally-beats-tyson-fury-what-more-must-he-pr.mdx",
+  "published_at": "2026-12-13T12:40:22.094Z",
+  "section_id": "sports",
+  "section_label": "Sports",
+  "topic_id": "major-leagues",
+  "topic_label": "Major Leagues",
+  "subsection": "Anthony Joshua finally beat Tyson Fury. What more does he have to prove?",
+  "topics": [
+    "Anthony Joshua finally beat Tyson Fury. What more does he have to prove?"
+  ],
+  "writer": {
+    "writer_id": "features",
+    "author_id": "owen_foster",
+    "author_name": "Owen Foster",
+    "author_title": "Features Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/89rul39ox2i/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/89rul39ox2i/cover.jpg",
+    "source_url": "https://unsplash.com/photos/grayscale-photo-of-man-89rul39ox2I",
+    "asset_key": "unsplash:89rul39ox2I",
+    "alt_text": "Illustration for Anthony Joshua Finally Beats Tyson Fury. What More Must He Prove?",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "Tyson Fury photo",
+    "relevance_tier": "weak",
+    "article_relevance_score": 0,
+    "asset_quality_score": 94,
+    "editorial_fit_score": 26,
+    "image_fit_score": 0.7,
+    "visual_concepts": [
+      "stadium",
+      "arena",
+      "game action",
+      "anthony",
+      "joshua",
+      "finally"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.7,
+    "is_fallback": false
+  },
+  "tags": [
+    "Major Leagues",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 1,
+    "total_sources": 2,
+    "direct_event_source_count": 2,
+    "independent_event_domains": 1,
+    "publish_ready_sources": [
+      {
+        "title": "Anthony Joshua finally beat Tyson Fury. What more does he have to prove?",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-tyson-fury-lennox-lewis-retirement",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "Anthony Joshua beats Tyson Fury on points as heavyweight grudge match falls flat",
+        "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-beats-tyson-fury-on-points-as-heavyweight-grudge-match-falls-flat",
+        "domain": "theguardian.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": false,
+    "blocking_errors": [
+      "Primary topic tag unsupported by article evidence: Major Leagues",
+      "Primary topic_id unsupported by article evidence: major-leagues"
+    ],
+    "warnings": [
+      "Canonical tag set is thinner than expected for publish review"
+    ],
+    "source_checks": {
+      "publish_ready_count": 2,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": []
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "major-leagues",
+          "label": "Major Leagues",
+          "type": "topic"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [
+        {
+          "slug": "major-leagues",
+          "label": "Major Leagues",
+          "support": {
+            "supported": false,
+            "matchedAliases": []
+          }
+        }
+      ],
+      "primary_topic": {
+        "topic_id": "major-leagues",
+        "topic_label": "Major Leagues",
+        "supported": false,
+        "matched_aliases": []
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "Tyson Fury photo",
+      "article_relevance_score": 0,
+      "relevance_tier": "weak",
+      "overlap_ratio": 1,
+      "shared_tokens": [
+        "tyson",
+        "fury"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
