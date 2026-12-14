@@ -1,0 +1,143 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-14T12:43:08.207Z",
+  "event_id": "evt-2026-12-14-world-geopolitics-general-global-israel-congress",
+  "cluster_id": "evt-2026-12-14-world-geopolitics-general-global-israel-congress",
+  "article_type": "report",
+  "title": "Man who remotely orchestrated robberies sentenced to death",
+  "slug": "man-who-directed-robberies-remotely-receives-death-sentence-",
+  "canonical_slug": "2026-12-14-man-who-directed-robberies-remotely-receives-death-sentence",
+  "expected_url": "/article/2026-12-14-man-who-directed-robberies-remotely-receives-death-sentence",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-14-man-who-directed-robberies-remotely-receives-death-sentence.mdx",
+  "published_at": "2026-12-14T12:43:08.205Z",
+  "section_id": "news",
+  "section_label": "News",
+  "topic_id": "world-geopolitics",
+  "topic_label": "World & Geopolitics",
+  "subsection": "Man who remotely orchestrated robberies sentenced to death",
+  "topics": [
+    "Man who remotely orchestrated robberies sentenced to death"
+  ],
+  "writer": {
+    "writer_id": "reporter",
+    "author_id": "daniel_reed",
+    "author_name": "Daniel Reed",
+    "author_title": "News Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/cj0_ux5ejm4/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/cj0_ux5ejm4/cover.jpg",
+    "source_url": "https://unsplash.com/photos/people-stroll-down-a-busy-sunlit-tokyo-street-cj0_UX5EJM4",
+    "asset_key": "unsplash:cj0_UX5EJM4",
+    "alt_text": "Illustration for Man Who Directed Robberies Remotely Receives Death Sentence in Japan",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "Death Sentence courtroom photo",
+    "relevance_tier": "acceptable",
+    "article_relevance_score": 80,
+    "asset_quality_score": 100,
+    "editorial_fit_score": 86,
+    "image_fit_score": 0.94,
+    "visual_concepts": [
+      "diplomacy",
+      "international",
+      "summit",
+      "directed",
+      "robberies",
+      "remotely"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.94,
+    "is_fallback": false
+  },
+  "tags": [
+    "World & Geopolitics",
+    "Diplomacy",
+    "WHO",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 2,
+    "total_sources": 2,
+    "direct_event_source_count": 2,
+    "independent_event_domains": 2,
+    "publish_ready_sources": [
+      {
+        "title": "Man who remotely orchestrated robberies sentenced to death",
+        "url": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
+        "domain": "cbsnews.com"
+      },
+      {
+        "title": "‘Bigger than one man’: Democrats on what new Israeli government means for Gaza",
+        "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
+        "domain": "theguardian.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [],
+    "source_checks": {
+      "publish_ready_count": 2,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": [
+        {
+          "title": "‘Bigger than one man’: Democrats on what new Israeli government means for Gaza",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
+          "overlap_ratio": 0.11,
+          "shared_tokens": [
+            "man"
+          ]
+        }
+      ]
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "world-geopolitics",
+          "label": "World & Geopolitics",
+          "type": "topic"
+        },
+        {
+          "slug": "diplomacy",
+          "label": "Diplomacy",
+          "type": "theme"
+        },
+        {
+          "slug": "who",
+          "label": "WHO",
+          "type": "entity"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "world-geopolitics",
+        "topic_label": "World & Geopolitics",
+        "supported": true,
+        "matched_aliases": [
+          "gaza"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "Death Sentence courtroom photo",
+      "article_relevance_score": 80,
+      "relevance_tier": "acceptable",
+      "overlap_ratio": 0.67,
+      "shared_tokens": [
+        "death",
+        "sentence"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
