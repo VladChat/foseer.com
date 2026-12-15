@@ -1,0 +1,133 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-15T15:26:10.880Z",
+  "event_id": "evt-2026-12-15-ai-big-tech-general-global-google-tiktok",
+  "cluster_id": "evt-2026-12-15-ai-big-tech-general-global-google-tiktok",
+  "article_type": "analysis",
+  "title": "Google’s AI agent push and Disney’s TikTok tie-up: what’s really at stake?",
+  "slug": "google-s-ai-agent-push-and-disney-s-tiktok-tie-up-what-s-rea",
+  "canonical_slug": "2026-12-15-google-s-ai-agent-push-and-disney-s-tiktok-tie-up-what-s-rea",
+  "expected_url": "/article/2026-12-15-google-s-ai-agent-push-and-disney-s-tiktok-tie-up-what-s-rea",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-15-google-s-ai-agent-push-and-disney-s-tiktok-tie-up-what-s-rea.mdx",
+  "published_at": "2026-12-15T15:26:10.878Z",
+  "section_id": "tech",
+  "section_label": "Tech",
+  "topic_id": "ai-big-tech",
+  "topic_label": "AI & Big Tech",
+  "subsection": "AI & Big Tech",
+  "topics": [
+    "AI & Big Tech"
+  ],
+  "writer": {
+    "writer_id": "explainer",
+    "author_id": "olivia_brooks",
+    "author_name": "Olivia Brooks",
+    "author_title": "Explainers Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/cd5m3g19grk/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/cd5m3g19grk/cover.jpg",
+    "source_url": "https://unsplash.com/photos/woman-in-white-robe-lying-on-bed-Cd5M3G19Grk",
+    "asset_key": "unsplash:Cd5M3G19Grk",
+    "alt_text": "Illustration for Google’s AI agent push and Disney’s TikTok tie-up: what’s really at stake?",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "AI technology photo",
+    "relevance_tier": "usable",
+    "article_relevance_score": 34,
+    "asset_quality_score": 92,
+    "editorial_fit_score": 44,
+    "image_fit_score": 0.78,
+    "visual_concepts": [
+      "data center",
+      "ai visualization",
+      "server room",
+      "google’s",
+      "agent",
+      "disney’s"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.78,
+    "is_fallback": false
+  },
+  "tags": [
+    "AI & Big Tech",
+    "Artificial Intelligence",
+    "TikTok",
+    "Google",
+    "Analysis"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 1,
+    "total_sources": 1,
+    "direct_event_source_count": 1,
+    "independent_event_domains": 1,
+    "publish_ready_sources": [
+      {
+        "title": "Google dives deeper into AI agents, while Disney welcomes TikTok ...",
+        "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+        "domain": "cnbc.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [],
+    "source_checks": {
+      "publish_ready_count": 1,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": []
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "ai-big-tech",
+          "label": "AI & Big Tech",
+          "type": "topic"
+        },
+        {
+          "slug": "artificial-intelligence",
+          "label": "Artificial Intelligence",
+          "type": "theme"
+        },
+        {
+          "slug": "tiktok",
+          "label": "TikTok",
+          "type": "theme"
+        },
+        {
+          "slug": "google",
+          "label": "Google",
+          "type": "entity"
+        },
+        {
+          "slug": "analysis",
+          "label": "Analysis",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "ai-big-tech",
+        "topic_label": "AI & Big Tech",
+        "supported": true,
+        "matched_aliases": [
+          "ai",
+          "artificial intelligence"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "AI technology photo",
+      "article_relevance_score": 34,
+      "relevance_tier": "usable",
+      "overlap_ratio": 0,
+      "shared_tokens": [],
+      "placeholder_query": false
+    }
+  }
+}
