@@ -1,0 +1,140 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-17T12:35:04.463Z",
+  "event_id": "evt-2026-12-16-film-tv-general-global-apple",
+  "cluster_id": "evt-2026-12-16-film-tv-general-global-apple",
+  "article_type": "report",
+  "title": "Best movies of 2026 in the US: No 3",
+  "slug": "best-movies-of-2026-in-the-us-no-3-spotlights-a-sharply-draw",
+  "canonical_slug": "2026-12-17-best-movies-of-2026-in-the-us-no-3-spotlights-a-sharply-draw",
+  "expected_url": "/article/2026-12-17-best-movies-of-2026-in-the-us-no-3-spotlights-a-sharply-draw",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-17-best-movies-of-2026-in-the-us-no-3-spotlights-a-sharply-draw.mdx",
+  "published_at": "2026-12-17T12:35:04.461Z",
+  "section_id": "culture",
+  "section_label": "Culture",
+  "topic_id": "film-tv",
+  "topic_label": "Film & TV",
+  "subsection": "Best movies of 2026 in the US: No 3",
+  "topics": [
+    "Best movies of 2026 in the US: No 3"
+  ],
+  "writer": {
+    "writer_id": "reporter",
+    "author_id": "maya_collins",
+    "author_name": "Maya Collins",
+    "author_title": "News Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/z6_eajfdja8/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/z6_eajfdja8/cover.jpg",
+    "source_url": "https://unsplash.com/photos/the-moon-glows-in-the-dark-night-sky-Z6_EaJfDJa8",
+    "asset_key": "unsplash:Z6_EaJfDJa8",
+    "alt_text": "The moon glows in the dark night sky.",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "Best Movies of concert photo",
+    "relevance_tier": "strong",
+    "article_relevance_score": 100,
+    "asset_quality_score": 94,
+    "editorial_fit_score": 98,
+    "image_fit_score": 0.39,
+    "visual_concepts": [
+      "cinema",
+      "film set",
+      "movie theater",
+      "movies",
+      "spotlights",
+      "sharply"
+    ],
+    "retry_attempted": true,
+    "initial_fit_score": 0.36,
+    "is_fallback": false
+  },
+  "tags": [
+    "Film & TV",
+    "United States",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 3,
+    "total_sources": 4,
+    "direct_event_source_count": 4,
+    "independent_event_domains": 3,
+    "publish_ready_sources": [
+      {
+        "title": "Best movies of 2026 in the US: No 3",
+        "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The 50 best albums of 2026: No 4",
+        "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "The Best Music Documentaries of 2026",
+        "url": "https://rollingstoneindia.com/the-best-music-documentaries-of-2026",
+        "domain": "rollingstoneindia.com"
+      },
+      {
+        "title": "The 15 best TV shows of 2026",
+        "url": "https://the-independent.com/arts-entertainment/tv/features/best-tv-shows-year-2026-bbc-netflix-b3100963.html",
+        "domain": "the-independent.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [],
+    "source_checks": {
+      "publish_ready_count": 4,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": []
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "film-tv",
+          "label": "Film & TV",
+          "type": "topic"
+        },
+        {
+          "slug": "united-states",
+          "label": "United States",
+          "type": "geography"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "film-tv",
+        "topic_label": "Film & TV",
+        "supported": true,
+        "matched_aliases": [
+          "film",
+          "tv",
+          "streaming"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "Best Movies of concert photo",
+      "article_relevance_score": 100,
+      "relevance_tier": "strong",
+      "overlap_ratio": 0.67,
+      "shared_tokens": [
+        "best",
+        "movies"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
