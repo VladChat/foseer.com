@@ -1,0 +1,146 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-18T12:35:40.390Z",
+  "event_id": "evt-2026-12-18-major-leagues-general-global-nfl-nba",
+  "cluster_id": "evt-2026-12-18-major-leagues-general-global-nfl-nba",
+  "article_type": "report",
+  "title": "NHL announces 2027 All-Star format: U25 skills competition, 3-on",
+  "slug": "nhl-sets-2027-all-star-weekend-around-u-25-skills-and-3-on-3",
+  "canonical_slug": "2026-12-18-nhl-sets-2027-all-star-weekend-around-u-25-skills-and-3-on-3",
+  "expected_url": "/article/2026-12-18-nhl-sets-2027-all-star-weekend-around-u-25-skills-and-3-on-3",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-18-nhl-sets-2027-all-star-weekend-around-u-25-skills-and-3-on-3.mdx",
+  "published_at": "2026-12-18T12:35:40.389Z",
+  "section_id": "sports",
+  "section_label": "Sports",
+  "topic_id": "transfers-business",
+  "topic_label": "Transfers & Business",
+  "subsection": "NHL announces 2027 All-Star format: U25 skills competition, 3-on",
+  "topics": [
+    "NHL announces 2027 All-Star format: U25 skills competition, 3-on"
+  ],
+  "writer": {
+    "writer_id": "features",
+    "author_id": "chloe_warren",
+    "author_name": "Chloe Warren",
+    "author_title": "Features Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/kvxpfu2l2o0/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/kvxpfu2l2o0/cover.jpg",
+    "source_url": "https://unsplash.com/photos/teenage-football-players-sitting-on-a-bench-kvXpFu2l2O0",
+    "asset_key": "unsplash:kvXpFu2l2O0",
+    "alt_text": "Illustration for NHL Sets 2027 All-Star Weekend Around U-25 Skills and 3-on-3 Play",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "NHL hockey photo",
+    "relevance_tier": "strong",
+    "article_relevance_score": 100,
+    "asset_quality_score": 94,
+    "editorial_fit_score": 98,
+    "image_fit_score": 0.99,
+    "visual_concepts": [
+      "athlete signing",
+      "team logo",
+      "press conference",
+      "weekend",
+      "around",
+      "skills"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.99,
+    "is_fallback": false
+  },
+  "tags": [
+    "Transfers & Business",
+    "NHL",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 1,
+    "total_sources": 2,
+    "direct_event_source_count": 2,
+    "independent_event_domains": 1,
+    "publish_ready_sources": [
+      {
+        "title": "NHL announces 2027 All-Star format: U25 skills competition, 3",
+        "url": "https://www.nytimes.com/athletic/7868969/2026/12/16/nhl-2027-all-star-game-skills-competition/",
+        "domain": "nytimes.com"
+      },
+      {
+        "title": "2027 NFL Draft QBs decision updates: Who's turning pro? Who's ...",
+        "url": "https://www.nytimes.com/athletic/7864275/nfl-draft-2027-quarterbacks-mestemaker-simmons/",
+        "domain": "nytimes.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": false,
+    "blocking_errors": [
+      "Primary topic tag unsupported by article evidence: Transfers & Business",
+      "Primary topic_id unsupported by article evidence: transfers-business"
+    ],
+    "warnings": [],
+    "source_checks": {
+      "publish_ready_count": 2,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": [
+        {
+          "title": "2027 NFL Draft QBs decision updates: Who's turning pro? Who's ...",
+          "url": "https://www.nytimes.com/athletic/7864275/nfl-draft-2027-quarterbacks-mestemaker-simmons/",
+          "overlap_ratio": 0.11,
+          "shared_tokens": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "transfers-business",
+          "label": "Transfers & Business",
+          "type": "topic"
+        },
+        {
+          "slug": "nhl",
+          "label": "NHL",
+          "type": "theme"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [
+        {
+          "slug": "transfers-business",
+          "label": "Transfers & Business",
+          "support": {
+            "supported": false,
+            "matchedAliases": []
+          }
+        }
+      ],
+      "primary_topic": {
+        "topic_id": "transfers-business",
+        "topic_label": "Transfers & Business",
+        "supported": false,
+        "matched_aliases": []
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "NHL hockey photo",
+      "article_relevance_score": 100,
+      "relevance_tier": "strong",
+      "overlap_ratio": 0.5,
+      "shared_tokens": [
+        "nhl"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
