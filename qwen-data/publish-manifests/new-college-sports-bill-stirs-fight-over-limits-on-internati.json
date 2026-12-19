@@ -1,0 +1,135 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-19T12:33:44.282Z",
+  "event_id": "evt-2026-12-19-major-leagues-general-global",
+  "cluster_id": "evt-2026-12-19-major-leagues-general-global",
+  "article_type": "report",
+  "title": "International athletes muddy debate on the Protect College Sports Act",
+  "slug": "new-college-sports-bill-stirs-fight-over-limits-on-internati",
+  "canonical_slug": "2026-12-19-new-college-sports-bill-stirs-fight-over-limits-on-internati",
+  "expected_url": "/article/2026-12-19-new-college-sports-bill-stirs-fight-over-limits-on-internati",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-19-new-college-sports-bill-stirs-fight-over-limits-on-internati.mdx",
+  "published_at": "2026-12-19T12:33:44.280Z",
+  "section_id": "sports",
+  "section_label": "Sports",
+  "topic_id": "athletes-culture",
+  "topic_label": "Athletes & Culture",
+  "subsection": "International athletes muddy debate on the Protect College Sports Act",
+  "topics": [
+    "International athletes muddy debate on the Protect College Sports Act"
+  ],
+  "writer": {
+    "writer_id": "features",
+    "author_id": "lucas_morris",
+    "author_name": "Lucas Morris",
+    "author_title": "Features Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/n7lfef1jfna/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/n7lfef1jfna/cover.jpg",
+    "source_url": "https://unsplash.com/photos/athletes-competing-in-a-hurdle-race-on-a-track-N7lFef1JFnA",
+    "asset_key": "unsplash:N7lFef1JFnA",
+    "alt_text": "Illustration for New College Sports Bill Stirs Fight Over Limits on International Athletes",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "International Athletes hockey photo",
+    "relevance_tier": "acceptable",
+    "article_relevance_score": 100,
+    "asset_quality_score": 98,
+    "editorial_fit_score": 99,
+    "image_fit_score": 1,
+    "visual_concepts": [
+      "athlete portrait",
+      "sports culture",
+      "fans",
+      "stirs",
+      "fight",
+      "limits"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 1,
+    "is_fallback": false
+  },
+  "tags": [
+    "Athletes & Culture",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 4,
+    "total_sources": 4,
+    "direct_event_source_count": 4,
+    "independent_event_domains": 4,
+    "publish_ready_sources": [
+      {
+        "title": "International athletes muddy debate on the Protect College Sports Act : NPR",
+        "url": "https://npr.org/2026/12/18/nx-s1-6085190/international-athletes-muddy-debate-on-the-protect-college-sports-act",
+        "domain": "npr.org"
+      },
+      {
+        "title": "House passes revised college sports bill with limits on international athletes and coaches’ buyouts",
+        "url": "https://chron.com/sports/article/house-passes-revised-college-sports-bill-with-22583190.php",
+        "domain": "chron.com"
+      },
+      {
+        "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
+        "url": "https://espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+        "domain": "espn.com"
+      },
+      {
+        "title": "The Foreign Athlete Takeover Of College Sports Is Hitting March Madness",
+        "url": "https://dailywire.com/news/the-foreign-athlete-takeover-of-college-sports-is-hitting-march-madness",
+        "domain": "dailywire.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [
+      "Canonical tag set is thinner than expected for publish review"
+    ],
+    "source_checks": {
+      "publish_ready_count": 4,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": []
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "athletes-culture",
+          "label": "Athletes & Culture",
+          "type": "topic"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "athletes-culture",
+        "topic_label": "Athletes & Culture",
+        "supported": true,
+        "matched_aliases": [
+          "athletes",
+          "athlete"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "International Athletes hockey photo",
+      "article_relevance_score": 100,
+      "relevance_tier": "acceptable",
+      "overlap_ratio": 0.67,
+      "shared_tokens": [
+        "international",
+        "athletes"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
