@@ -1,0 +1,140 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-26T12:33:50.572Z",
+  "event_id": "evt-2026-12-26-space-astronomy-general-global",
+  "cluster_id": "evt-2026-12-26-space-astronomy-general-global",
+  "article_type": "report",
+  "title": "APOD: 2026 December 26",
+  "slug": "why-nasa-s-daily-space-photo-matters-reading-the-apod-signal",
+  "canonical_slug": "2026-12-26-why-nasa-s-daily-space-photo-matters-reading-the-apod-signal",
+  "expected_url": "/article/2026-12-26-why-nasa-s-daily-space-photo-matters-reading-the-apod-signal",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-26-why-nasa-s-daily-space-photo-matters-reading-the-apod-signal.mdx",
+  "published_at": "2026-12-26T12:33:50.570Z",
+  "section_id": "tech",
+  "section_label": "Tech",
+  "topic_id": "space-astronomy",
+  "topic_label": "Space & Astronomy",
+  "subsection": "APOD: 2026 December 26",
+  "topics": [
+    "APOD: 2026 December 26"
+  ],
+  "writer": {
+    "writer_id": "explainer",
+    "author_id": "noah_bennett",
+    "author_name": "Noah Bennett",
+    "author_title": "Explainers Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/74twpvqaf_8/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/74twpvqaf_8/cover.jpg",
+    "source_url": "https://unsplash.com/photos/100-us-dollar-bill-74twpVqAf_8",
+    "asset_key": "unsplash:74twpVqAf_8",
+    "alt_text": "Illustration for Why NASA’s Daily Space Photo Matters: Reading the APOD Signal",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "APOD photo",
+    "relevance_tier": "weak",
+    "article_relevance_score": 2,
+    "asset_quality_score": 94,
+    "editorial_fit_score": 28,
+    "image_fit_score": 0.71,
+    "visual_concepts": [
+      "space",
+      "moon",
+      "mars",
+      "nasa’s",
+      "daily"
+    ],
+    "retry_attempted": true,
+    "initial_fit_score": 0.18,
+    "is_fallback": false
+  },
+  "tags": [
+    "Space & Astronomy",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 1,
+    "total_sources": 2,
+    "direct_event_source_count": 2,
+    "independent_event_domains": 1,
+    "publish_ready_sources": [
+      {
+        "title": "APOD: 2026 December 26",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+        "domain": "science.nasa.gov"
+      },
+      {
+        "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+        "domain": "science.nasa.gov"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [
+      "Canonical tag set is thinner than expected for publish review"
+    ],
+    "source_checks": {
+      "publish_ready_count": 2,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": [
+        {
+          "title": "APOD: 2026 December 26",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "overlap_ratio": 0.14,
+          "shared_tokens": [
+            "apod"
+          ]
+        },
+        {
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "overlap_ratio": 0.14,
+          "shared_tokens": [
+            "apod"
+          ]
+        }
+      ]
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "space-astronomy",
+          "label": "Space & Astronomy",
+          "type": "topic"
+        },
+        {
+          "slug": "analysis",
+          "label": "Analysis",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "space-astronomy",
+        "topic_label": "Space & Astronomy",
+        "supported": true,
+        "matched_aliases": [
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "APOD photo",
+      "article_relevance_score": 2,
+      "relevance_tier": "weak",
+      "overlap_ratio": 1,
+      "shared_tokens": [
+        "apod"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
