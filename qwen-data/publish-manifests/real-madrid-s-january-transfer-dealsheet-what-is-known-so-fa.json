@@ -1,0 +1,130 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-27T12:34:45.526Z",
+  "event_id": "evt-2026-12-26-major-leagues-general-global",
+  "cluster_id": "evt-2026-12-26-major-leagues-general-global",
+  "article_type": "report",
+  "title": "Real Madrid January Transfer DealSheet: Are the Spanish giants ...",
+  "slug": "real-madrid-s-january-transfer-dealsheet-what-is-known-so-fa",
+  "canonical_slug": "2026-12-27-real-madrid-s-january-transfer-dealsheet-what-is-known-so-fa",
+  "expected_url": "/article/2026-12-27-real-madrid-s-january-transfer-dealsheet-what-is-known-so-fa",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-27-real-madrid-s-january-transfer-dealsheet-what-is-known-so-fa.mdx",
+  "published_at": "2026-12-27T12:34:45.524Z",
+  "section_id": "tech",
+  "section_label": "Tech",
+  "topic_id": "cybersecurity",
+  "topic_label": "Cybersecurity",
+  "subsection": "Real Madrid January Transfer DealSheet: Are the Spanish giants ...",
+  "topics": [
+    "Real Madrid January Transfer DealSheet: Are the Spanish giants ..."
+  ],
+  "writer": {
+    "writer_id": "explainer",
+    "author_id": "olivia_brooks",
+    "author_name": "Olivia Brooks",
+    "author_title": "Explainers Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/j55tmqkzq4k/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/j55tmqkzq4k/cover.jpg",
+    "source_url": "https://unsplash.com/photos/doctor-and-nurses-inside-operating-room-j55TmqkzQ4k",
+    "asset_key": "unsplash:j55TmqkzQ4k",
+    "alt_text": "Illustration for Real Madrid’s January transfer dealsheet: what is known so far",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "Real Madrid January Transfer technology photo",
+    "relevance_tier": "weak",
+    "article_relevance_score": 0,
+    "asset_quality_score": 98,
+    "editorial_fit_score": 27,
+    "image_fit_score": 0.71,
+    "visual_concepts": [
+      "lock icon",
+      "cybersecurity",
+      "digital security",
+      "madrid’s",
+      "january",
+      "transfer"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.71,
+    "is_fallback": false
+  },
+  "tags": [
+    "Cybersecurity",
+    "Real Madrid",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 1,
+    "total_sources": 2,
+    "direct_event_source_count": 2,
+    "independent_event_domains": 1,
+    "publish_ready_sources": [
+      {
+        "title": "Real Madrid January Transfer DealSheet: Are the Spanish giants ...",
+        "url": "https://www.nytimes.com/athletic/7875151/2026/12/26/real-madrid-transfer-january-window-mourinho/",
+        "domain": "nytimes.com"
+      },
+      {
+        "title": "Forest January Transfer DealSheet: Latest on Aina future and ...",
+        "url": "https://www.nytimes.com/athletic/7873514/2026/12/26/forest-january-transfer-dealsheet-latest-on-aina-future-and-mamardashvili-interest/",
+        "domain": "nytimes.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [],
+    "source_checks": {
+      "publish_ready_count": 2,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": []
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "cybersecurity",
+          "label": "Cybersecurity",
+          "type": "topic"
+        },
+        {
+          "slug": "real-madrid",
+          "label": "Real Madrid",
+          "type": "entity"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "cybersecurity",
+        "topic_label": "Cybersecurity",
+        "supported": true,
+        "matched_aliases": [
+          "security"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "Real Madrid January Transfer technology photo",
+      "article_relevance_score": 0,
+      "relevance_tier": "weak",
+      "overlap_ratio": 0.8,
+      "shared_tokens": [
+        "real",
+        "madrid",
+        "january",
+        "transfer"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
