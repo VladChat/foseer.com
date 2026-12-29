@@ -1,0 +1,133 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-29T12:36:09.597Z",
+  "event_id": "evt-2026-12-29-major-leagues-general-global-iran",
+  "cluster_id": "evt-2026-12-29-major-leagues-general-global-iran",
+  "article_type": "report",
+  "title": "Former snooker world champion Stephen Hendry facing bankruptcy ...",
+  "slug": "stephen-hendry-faces-bankruptcy-petition-over-unpaid-tax-deb",
+  "canonical_slug": "2026-12-29-stephen-hendry-faces-bankruptcy-petition-over-unpaid-tax-deb",
+  "expected_url": "/article/2026-12-29-stephen-hendry-faces-bankruptcy-petition-over-unpaid-tax-deb",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-29-stephen-hendry-faces-bankruptcy-petition-over-unpaid-tax-deb.mdx",
+  "published_at": "2026-12-29T12:36:09.596Z",
+  "section_id": "sports",
+  "section_label": "Sports",
+  "topic_id": "major-leagues",
+  "topic_label": "Major Leagues",
+  "subsection": "Former snooker world champion Stephen Hendry facing bankruptcy ...",
+  "topics": [
+    "Former snooker world champion Stephen Hendry facing bankruptcy ..."
+  ],
+  "writer": {
+    "writer_id": "features",
+    "author_id": "grace_holloway",
+    "author_name": "Grace Holloway",
+    "author_title": "Features Desk"
+  },
+  "image": {
+    "provider": "unsplash",
+    "image_path": "~/assets/images/library/unsplash/8ktobbq4l30/cover.jpg",
+    "file_relative_path": "src/assets/images/library/unsplash/8ktobbq4l30/cover.jpg",
+    "source_url": "https://unsplash.com/photos/a-drawing-of-a-woman-with-long-hair-8ktOBbq4L30",
+    "asset_key": "unsplash:8ktOBbq4L30",
+    "alt_text": "Illustration for Stephen Hendry Faces Bankruptcy Petition Over Unpaid Tax Debts",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "Stephen Hendry courtroom photo",
+    "relevance_tier": "weak",
+    "article_relevance_score": 0,
+    "asset_quality_score": 92,
+    "editorial_fit_score": 26,
+    "image_fit_score": 0.7,
+    "visual_concepts": [
+      "stadium",
+      "arena",
+      "game action",
+      "stephen",
+      "hendry",
+      "faces"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.7,
+    "is_fallback": false
+  },
+  "tags": [
+    "Major Leagues",
+    "Bankruptcy",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 1,
+    "total_sources": 1,
+    "direct_event_source_count": 1,
+    "independent_event_domains": 1,
+    "publish_ready_sources": [
+      {
+        "title": "Former snooker world champion Stephen Hendry facing bankruptcy ...",
+        "url": "https://www.nytimes.com/athletic/7891504/2026/12/27/snooker-stephen-hendry-bankruptcy/",
+        "domain": "nytimes.com"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": false,
+    "blocking_errors": [
+      "Primary topic tag unsupported by article evidence: Major Leagues",
+      "Primary topic_id unsupported by article evidence: major-leagues"
+    ],
+    "warnings": [],
+    "source_checks": {
+      "publish_ready_count": 1,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": []
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "major-leagues",
+          "label": "Major Leagues",
+          "type": "topic"
+        },
+        {
+          "slug": "bankruptcy",
+          "label": "Bankruptcy",
+          "type": "theme"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [
+        {
+          "slug": "major-leagues",
+          "label": "Major Leagues",
+          "support": {
+            "supported": false,
+            "matchedAliases": []
+          }
+        }
+      ],
+      "primary_topic": {
+        "topic_id": "major-leagues",
+        "topic_label": "Major Leagues",
+        "supported": false,
+        "matched_aliases": []
+      }
+    },
+    "image_checks": {
+      "provider": "unsplash",
+      "query_used": "Stephen Hendry courtroom photo",
+      "article_relevance_score": 0,
+      "relevance_tier": "weak",
+      "overlap_ratio": 0.67,
+      "shared_tokens": [
+        "stephen",
+        "hendry"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
