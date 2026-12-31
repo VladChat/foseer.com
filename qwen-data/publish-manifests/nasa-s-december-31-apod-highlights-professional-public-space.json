@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "generated_at": "2026-12-31T12:35:47.921Z",
+  "event_id": "evt-2026-12-31-space-astronomy-general-global-china",
+  "cluster_id": "evt-2026-12-31-space-astronomy-general-global-china",
+  "article_type": "report",
+  "title": "APOD: 2026 December 31",
+  "slug": "nasa-s-december-31-apod-highlights-professional-public-space",
+  "canonical_slug": "2026-12-31-nasa-s-december-31-apod-highlights-professional-public-space",
+  "expected_url": "/article/2026-12-31-nasa-s-december-31-apod-highlights-professional-public-space",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2026-12-31-nasa-s-december-31-apod-highlights-professional-public-space.mdx",
+  "published_at": "2026-12-31T12:35:47.919Z",
+  "section_id": "tech",
+  "section_label": "Tech",
+  "topic_id": "space-astronomy",
+  "topic_label": "Space & Astronomy",
+  "subsection": "APOD: 2026 December 31",
+  "topics": [
+    "APOD: 2026 December 31"
+  ],
+  "writer": {
+    "writer_id": "explainer",
+    "author_id": "noah_bennett",
+    "author_name": "Noah Bennett",
+    "author_title": "Explainers Desk"
+  },
+  "image": {
+    "provider": "pexels",
+    "image_path": "~/assets/images/library/pexels/33517294/cover.jpg",
+    "file_relative_path": "src/assets/images/library/pexels/33517294/cover.jpg",
+    "source_url": "https://www.pexels.com/photo/modern-prada-storefront-on-the-vegas-strip-33517294/",
+    "asset_key": "pexels:33517294",
+    "alt_text": "Illustration for NASA’s December 31 APOD Highlights Professional, Public Space Imagery",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "December photo",
+    "relevance_tier": "weak",
+    "article_relevance_score": 7,
+    "asset_quality_score": 92,
+    "editorial_fit_score": 31,
+    "image_fit_score": 0.72,
+    "visual_concepts": [
+      "space",
+      "moon",
+      "mars",
+      "nasa’s",
+      "december",
+      "highlights"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.72,
+    "is_fallback": false
+  },
+  "tags": [
+    "Space & Astronomy",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 1,
+    "total_sources": 2,
+    "direct_event_source_count": 2,
+    "independent_event_domains": 1,
+    "publish_ready_sources": [
+      {
+        "title": "APOD: 2026 December 31",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+        "domain": "science.nasa.gov"
+      },
+      {
+        "title": "APOD: 2026 December 29",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+        "domain": "science.nasa.gov"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": true,
+    "blocking_errors": [],
+    "warnings": [
+      "Canonical tag set is thinner than expected for publish review"
+    ],
+    "source_checks": {
+      "publish_ready_count": 2,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": []
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "space-astronomy",
+          "label": "Space & Astronomy",
+          "type": "topic"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [],
+      "primary_topic": {
+        "topic_id": "space-astronomy",
+        "topic_label": "Space & Astronomy",
+        "supported": true,
+        "matched_aliases": [
+          "space",
+          "astronomy"
+        ]
+      }
+    },
+    "image_checks": {
+      "provider": "pexels",
+      "query_used": "December photo",
+      "article_relevance_score": 7,
+      "relevance_tier": "weak",
+      "overlap_ratio": 1,
+      "shared_tokens": [
+        "december"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
