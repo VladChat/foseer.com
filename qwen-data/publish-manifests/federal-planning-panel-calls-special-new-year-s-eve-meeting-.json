@@ -1,0 +1,148 @@
+{
+  "version": 3,
+  "generated_at": "2027-01-01T12:35:24.613Z",
+  "event_id": "evt-2026-12-31-us-politics-general-global",
+  "cluster_id": "evt-2026-12-31-us-politics-general-global",
+  "article_type": "report",
+  "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+  "slug": "federal-planning-panel-calls-special-new-year-s-eve-meeting-",
+  "canonical_slug": "2027-01-01-federal-planning-panel-calls-special-new-year-s-eve-meeting",
+  "expected_url": "/article/2027-01-01-federal-planning-panel-calls-special-new-year-s-eve-meeting",
+  "file_path": "/home/runner/work/foseer.com/foseer.com/src/data/post/2027-01-01-federal-planning-panel-calls-special-new-year-s-eve-meeting.mdx",
+  "published_at": "2027-01-01T12:35:24.612Z",
+  "section_id": "news",
+  "section_label": "News",
+  "topic_id": "us-politics",
+  "topic_label": "U.S. Politics & Policy",
+  "subsection": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+  "topics": [
+    "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects"
+  ],
+  "writer": {
+    "writer_id": "reporter",
+    "author_id": "emma_carter",
+    "author_name": "Emma Carter",
+    "author_title": "News Desk"
+  },
+  "image": {
+    "provider": "pixabay",
+    "image_path": "~/assets/images/library/pixabay/3385958/cover.jpg",
+    "file_relative_path": "src/assets/images/library/pixabay/3385958/cover.jpg",
+    "source_url": "https://pixabay.com/photos/munich-architecture-court-of-justice-3385958/",
+    "asset_key": "pixabay:3385958",
+    "alt_text": "munich, architecture, court of justice, the federal constitutional court, bavaria, district court, facade, flag, building, city, historic center, munich, munich, munich, munich, munich",
+    "selection_mode": "local_registry_reuse_precheck",
+    "query_used": "Trump golf photo",
+    "relevance_tier": "acceptable",
+    "article_relevance_score": 60,
+    "asset_quality_score": 89,
+    "editorial_fit_score": 68,
+    "image_fit_score": 0.47,
+    "visual_concepts": [
+      "white house",
+      "capitol",
+      "congress",
+      "federal",
+      "planning",
+      "panel"
+    ],
+    "retry_attempted": false,
+    "initial_fit_score": 0.47,
+    "is_fallback": false
+  },
+  "tags": [
+    "U.S. Politics & Policy",
+    "Report"
+  ],
+  "source_pack": {
+    "passes_gate": true,
+    "unique_domains": 3,
+    "total_sources": 3,
+    "direct_event_source_count": 3,
+    "independent_event_domains": 3,
+    "publish_ready_sources": [
+      {
+        "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting",
+        "domain": "theguardian.com"
+      },
+      {
+        "title": "NCPC planning commission approves Trump golf course",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+        "domain": "npr.org"
+      },
+      {
+        "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee",
+        "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+        "domain": "fda.gov"
+      }
+    ]
+  },
+  "semantic_validation": {
+    "editorial_valid": false,
+    "blocking_errors": [
+      "Primary topic tag unsupported by article evidence: U.S. Politics & Policy",
+      "Primary topic_id unsupported by article evidence: us-politics"
+    ],
+    "warnings": [
+      "Canonical tag set is thinner than expected for publish review"
+    ],
+    "source_checks": {
+      "publish_ready_count": 3,
+      "mismatched_sources": [],
+      "generic_sources": [],
+      "weak_title_overlap_sources": [
+        {
+          "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee",
+          "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+          "overlap_ratio": 0.1,
+          "shared_tokens": [
+            "meeting"
+          ]
+        }
+      ]
+    },
+    "tag_checks": {
+      "selected_tags": [
+        {
+          "slug": "us-politics",
+          "label": "U.S. Politics & Policy",
+          "type": "topic"
+        },
+        {
+          "slug": "report",
+          "label": "Report",
+          "type": "format"
+        }
+      ],
+      "unsupported_tags": [
+        {
+          "slug": "us-politics",
+          "label": "U.S. Politics & Policy",
+          "support": {
+            "supported": false,
+            "matchedAliases": []
+          }
+        }
+      ],
+      "primary_topic": {
+        "topic_id": "us-politics",
+        "topic_label": "U.S. Politics & Policy",
+        "supported": false,
+        "matched_aliases": []
+      }
+    },
+    "image_checks": {
+      "provider": "pixabay",
+      "query_used": "Trump golf photo",
+      "article_relevance_score": 60,
+      "relevance_tier": "acceptable",
+      "overlap_ratio": 1,
+      "shared_tokens": [
+        "trump",
+        "golf"
+      ],
+      "placeholder_query": false
+    }
+  }
+}
